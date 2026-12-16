@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* LocalGravity Antigravity-inspired Dark Theme Tokens (JSON/VS Code theme compatible) */
+:root {
+  color-scheme: dark;
+  --lg-bg-base: #0b0d12;
+  --lg-bg-panel: #11141c;
+  --lg-bg-elevated: #171b26;
+  --lg-bg-hover: #1f2535;
+  --lg-border-subtle: rgba(148, 163, 184, 0.12);
+  --lg-border-strong: rgba(148, 163, 184, 0.24);
+  --lg-text-primary: #eef2ff;
+  --lg-text-secondary: #9aa5be;
+  --lg-text-muted: #64708a;
+  --lg-accent-primary: #6366f1;
+  --lg-accent-glow: rgba(99, 102, 241, 0.25);
+  --lg-accent-success: #22c55e;
+  --lg-accent-warning: #f59e0b;
+  --lg-accent-danger: #ef4444;
+  --lg-accent-think: #a855f7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--lg-bg-base);
+  color: var(--lg-text-primary);
+}
+
+/* Subtle dark scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.2);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.35);
+}
+
+@keyframes pulse-soft {
+  0%, 100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 1.6s ease-in-out infinite;
+}

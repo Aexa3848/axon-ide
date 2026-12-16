@@ -1,0 +1,38 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+dist-ssr/
+src-tauri/target/
+src-tauri/gen/
+
+# Local AI weights, caches, and runtime data
+.localgravity/
+*.gguf
+*.gguf.part
+*.part
+*.bin
+*.onnx
+mcp_servers.json
+
+# Binaries & installers
+*.exe
+*.msi
+*.deb
+*.AppImage
+*.dmg
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*secret*
+*credentials*
+
+# Logs & OS junk
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini
