@@ -121,11 +121,11 @@ export const TerminalPanel: React.FC = () => {
       };
     } else {
       setStatusLabel('preview');
-      term.writeln('\x1b[36mLocalGravity Integrated Terminal (Web Preview)\x1b[0m');
+      term.writeln('\x1b[36mAxon Integrated Terminal (Web Preview)\x1b[0m');
       term.writeln(
         '\x1b[90mRun via `npm run tauri dev` to attach a real native PowerShell/bash PTY.\x1b[0m\r\n'
       );
-      term.write('\x1b[32mlocalgravity\x1b[0m \x1b[34m~\x1b[0m $ ');
+      term.write('\x1b[32maxon-ide\x1b[0m \x1b[34m~\x1b[0m $ ');
 
       let line = '';
       const dataDisp = term.onData((data) => {
@@ -137,7 +137,7 @@ export const TerminalPanel: React.FC = () => {
             appendRecent(`$ ${line.trim()}\n${msg}\n`);
           }
           line = '';
-          term.write('\x1b[32mlocalgravity\x1b[0m \x1b[34m~\x1b[0m $ ');
+          term.write('\x1b[32maxon-ide\x1b[0m \x1b[34m~\x1b[0m $ ');
         } else if (data === '\u007f') {
           if (line.length > 0) {
             line = line.slice(0, -1);

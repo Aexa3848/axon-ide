@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* LocalGravity Antigravity-inspired Dark Theme Tokens (JSON/VS Code theme compatible) */
+/* Axon Axon Obsidian Dark Theme Tokens (JSON/VS Code theme compatible) */
 :root {
   color-scheme: dark;
   --lg-bg-base: #0b0d12;

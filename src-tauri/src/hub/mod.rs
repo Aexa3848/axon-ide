@@ -105,7 +105,7 @@ pub fn default_models_dir() -> PathBuf {
     #[cfg(not(target_os = "windows"))]
     let base = std::env::var("HOME").unwrap_or_else(|_| ".".to_string());
 
-    PathBuf::from(base).join(".localgravity").join("models")
+    PathBuf::from(base).join(".axon-ide").join("models")
 }
 
 fn detect_quant_tag(filename: &str) -> String {

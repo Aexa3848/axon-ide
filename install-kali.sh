@@ -2,7 +2,7 @@
 set -euo pipefail
 
 echo "=================================================="
-echo "  LocalGravity IDE — Автоустановка для Kali Linux"
+echo "  Axon IDE — Автоустановка для Kali Linux"
 echo "=================================================="
 
 echo "[1/5] Установка системных пакетов Tauri v2 (WebKitGTK, GCC, OpenSSL)..."
@@ -37,20 +37,20 @@ fi
 # Создаём ярлык на рабочем столе Kali
 DESKTOP_DIR="${XDG_DESKTOP_DIR:-$HOME/Desktop}"
 if [ -d "$DESKTOP_DIR" ]; then
-  cat > "$DESKTOP_DIR/LocalGravity IDE.desktop" <<'EOF'
+  cat > "$DESKTOP_DIR/Axon IDE.desktop" <<'EOF'
 [Desktop Entry]
-Name=LocalGravity IDE
-Comment=Local Agentic AI IDE (Qwen / DeepSeek / GGUF / Ollama)
-Exec=localgravity
-Icon=localgravity
+Name=Axon IDE
+Comment=Offline-first AI Agentic IDE (Qwen / DeepSeek / GGUF / Ollama)
+Exec=env WEBKIT_DISABLE_DMABUF_RENDERER=1 /usr/bin/axon-ide
+Icon=axon-ide
 Terminal=false
 Type=Application
 Categories=Development;IDE;
 EOF
-  chmod +x "$DESKTOP_DIR/LocalGravity IDE.desktop"
+  chmod +x "$DESKTOP_DIR/Axon IDE.desktop"
 fi
 
 echo ""
-echo "✅ Готово! Запускайте LocalGravity IDE из меню приложений, с рабочего стола или командой: localgravity"
+echo "✅ Готово! Запускайте Axon IDE из меню приложений, с рабочего стола или командой: axon-ide"
 echo "💡 Если Kali запущен в виртуалке, а Ollama работает на Windows (RTX 4060):"
 echo "   укажите в настройках «Сервер (API)» адрес http://<IP-хоста-Windows>:11434/v1"

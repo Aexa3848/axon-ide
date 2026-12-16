@@ -1,12 +1,12 @@
 [package]
-name = "localgravity"
+name = "axon-ide"
 version = "0.1.0"
-description = "LocalGravity IDE — Antigravity-style AI IDE for Local LLMs"
-authors = ["LocalGravity Contributors"]
+description = "Axon IDE — Offline-first AI IDE for Local LLMs"
+authors = ["Axon Contributors"]
 edition = "2021"
 
 [lib]
-name = "localgravity_lib"
+name = "axon_ide_lib"
 crate-type = ["staticlib", "cdylib", "rlib"]
 
 [build-dependencies]

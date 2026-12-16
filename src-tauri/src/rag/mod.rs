@@ -365,8 +365,8 @@ pub async fn index_workspace(
         chunks,
     };
 
-    // Persist index cache inside `<workspace>/.localgravity/rag_index.json`
-    let cache_dir = root_path.join(".localgravity");
+    // Persist index cache inside `<workspace>/.axon-ide/rag_index.json`
+    let cache_dir = root_path.join(".axon-ide");
     if fs::create_dir_all(&cache_dir).is_ok() {
         if let Ok(serialized) = serde_json::to_string(&data) {
             let _ = fs::write(cache_dir.join("rag_index.json"), serialized);

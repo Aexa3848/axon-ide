@@ -423,7 +423,7 @@ pub fn run() {
             workspace_write_file
         ])
         .build(tauri::generate_context!())
-        .expect("error while building LocalGravity Tauri application");
+        .expect("error while building Axon Tauri application");
 
     app.run(|app_handle, event| {
         if let RunEvent::Exit = event {

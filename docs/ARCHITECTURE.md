@@ -1,6 +1,6 @@
-# LocalGravity IDE — Архитектурный план
+# Axon IDE — Архитектурный план
 
-**LocalGravity** — десктопная AI-ориентированная IDE с агентным управлением в стиле Google Antigravity, построенная на **Tauri v2 (Rust)** + **React/TypeScript** и полностью ориентированная на локальный инференс (**GGUF / llama.cpp**, **Ollama**, **LM Studio**, **vLLM**).
+**Axon** — десктопная AI-ориентированная IDE с агентным управлением с автономным агентным управлением, построенная на **Tauri v2 (Rust)** + **React/TypeScript** и полностью ориентированная на локальный инференс (**GGUF / llama.cpp**, **Ollama**, **LM Studio**, **vLLM**).
 
 ---
 
@@ -83,7 +83,7 @@ sequenceDiagram
 ## 3. Структура проекта
 
 ```text
-localgravity/
+axon-ide/
 ├── docs/
 │   └── ARCHITECTURE.md             # Архитектура, диаграммы и дорожная карта
 ├── src/                            # Frontend (React + TypeScript + Tailwind)

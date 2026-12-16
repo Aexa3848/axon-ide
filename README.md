@@ -1,12 +1,12 @@
-# LocalGravity IDE
+# Axon IDE
 
-AI-ориентированная десктопная IDE в стиле Google Antigravity, построенная на **Tauri v2 (Rust)** + **React / TypeScript / Tailwind CSS / Monaco Editor / xterm.js** и полностью адаптированная под работу с локальными языковыми моделями (**GGUF / llama.cpp**, **Ollama**, **LM Studio**, **vLLM**) без облачных API.
+AI-ориентированная десктопная IDE с автономным агентным управлением, построенная на **Tauri v2 (Rust)** + **React / TypeScript / Tailwind CSS / Monaco Editor / xterm.js** и полностью адаптированная под работу с локальными языковыми моделями (**GGUF / llama.cpp**, **Ollama**, **LM Studio**, **vLLM**) без облачных API.
 
 Подробная архитектура и диаграммы: [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md).
 
 ## Реализованные модули (Этапы 1–4)
 
-### 1. Концепция Antigravity UX и Редактор
+### 1. Агентный UX и Редактор
 - **Editor View + Mission Control (`Ctrl+Shift+A`)**: классический редактор на базе Monaco Editor + автономное рабочее пространство агента с отдельной доской Артефактов.
 - **Горячие клавиши**: `Ctrl+K` (инлайн-правка выделенного кода), `Ctrl+L` (фокус на чат с контекстом файла), `Ctrl+Shift+A` (Mission Control), `Ctrl+\`` (встроенный PTY-терминал), `Ctrl+S` (сохранение).
 - **Система Артефактов (Human-in-the-loop Gate)**: карточки `Implementation Plan`, цветной `Diff Preview` (Unified Diff), `Command Approval` и `Terminal Output` с кнопками `Approve & Apply / Run` и `Reject / Revise` (с передачей комментария обратно агенту).
@@ -20,12 +20,12 @@ AI-ориентированная десктопная IDE в стиле Google 
 ### 3. ReAct Agent Loop, PTY-терминал, Local Code RAG и Роутинг
 - **Встроенный PTY-терминал** (`portable-pty` + `@xterm/xterm`) с кнопкой `Send Output to Agent`.
 - **ReAct-агент** (`src-tauri/src/agent/`) с инструментами `list_files`, `read_file`, `search_code`, `semantic_search`, `propose_file_edit` (Unified Diff Gate) и `run_terminal_command` (захват `stdout/stderr/exit_code`), включая fallback-парсер `<tool_call>`.
-- **Локальный Code RAG** (`src-tauri/src/rag/mod.rs`): локальная векторизация кодовой базы через `/v1/embeddings` (или лексический fallback) с сохранением кеша в `.localgravity/rag_index.json`.
+- **Локальный Code RAG** (`src-tauri/src/rag/mod.rs`): локальная векторизация кодовой базы через `/v1/embeddings` (или лексический fallback) с сохранением кеша в `.axon-ide/rag_index.json`.
 - **Мульти-модельный роутер + FIM**: отдельные модели для ролей **Planner** (DeepSeek-R1), **Coder / Ctrl+K** (Qwen Coder), **FIM Autocomplete** (inline ghost-text в Monaco) и **Embeddings**.
 
 ### 4. MCP и Кастомные Темы
 - **MCP (Model Context Protocol) клиент** (`src-tauri/src/mcp/mod.rs`): подключение локальных stdio JSON-RPC 2.0 MCP-серверов (Git, SQLite, Filesystem и др.) с автоматическим пробросом их инструментов (`mcp__*`) в ReAct Agent Loop.
-- **Менеджер тем** (`src/lib/themeEngine.ts`): 4 встроенные тёмные темы (`Antigravity Obsidian`, `Tokyo Night Storm`, `Catppuccin Mocha`, `Gruvbox Dark Hard`), импорт тем **VS Code `.json`** (с синхронизацией подсветки Monaco) и live-редактор кастомного CSS.
+- **Менеджер тем** (`src/lib/themeEngine.ts`): 4 встроенные тёмные темы (`Axon Obsidian`, `Tokyo Night Storm`, `Catppuccin Mocha`, `Gruvbox Dark Hard`), импорт тем **VS Code `.json`** (с синхронизацией подсветки Monaco) и live-редактор кастомного CSS.
 
 ## Требования и запуск на Windows
 

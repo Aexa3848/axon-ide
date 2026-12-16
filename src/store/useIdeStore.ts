@@ -52,7 +52,7 @@ const DEMO_TABS: EditorTab[] = [
     language: 'typescript',
     isDirty: false,
     isVirtual: true,
-    content: `// LocalGravity IDE — Sample Agent Loop Module
+    content: `// Axon IDE — Sample Agent Loop Module
 // Hotkeys: Ctrl+K (Inline AI) | Ctrl+L (Ask File) | Ctrl+Shift+A (Mission Control) | Ctrl+\` (Terminal)
 
 export interface AgentStep {
@@ -349,9 +349,9 @@ export const useIdeStore = create<IdeStoreState>((set, get) => ({
       id: 'welcome-msg',
       role: 'assistant',
       thinking:
-        'LocalGravity Step 2 loaded: ReAct Agent Loop, Tool Runtime (ripgrep search, Unified Diff Gate, captured shell runner), and native PTY terminal.',
+        'Axon Step 2 loaded: ReAct Agent Loop, Tool Runtime (ripgrep search, Unified Diff Gate, captured shell runner), and native PTY terminal.',
       content:
-        'Добро пожаловать в **LocalGravity IDE**. В режиме **Agent** локальная модель может искать по коду, читать файлы, предлагать **Unified Diff** перед записью на диск и выполнять команды сборки/тестов с перехватом ошибок.',
+        'Добро пожаловать в **Axon IDE**. В режиме **Agent** локальная модель может искать по коду, читать файлы, предлагать **Unified Diff** перед записью на диск и выполнять команды сборки/тестов с перехватом ошибок.',
       isThinking: false,
       isStreaming: false,
       thinkingDurationMs: 380,
@@ -940,8 +940,8 @@ export const useIdeStore = create<IdeStoreState>((set, get) => ({
     // Standard Ask / Plan / Ctrl+K inline chat stream
     const systemPrompt =
       state.agentMode === 'plan'
-        ? 'You are LocalGravity Architect. Reason inside <think>...</think> and produce a structured Implementation Plan with affected files.'
-        : 'You are LocalGravity Assistant running locally. Reason inside <think>...</think> when helpful and answer concisely.';
+        ? 'You are Axon Architect. Reason inside <think>...</think> and produce a structured Implementation Plan with affected files.'
+        : 'You are Axon Assistant running locally. Reason inside <think>...</think> when helpful and answer concisely.';
 
     let contextualPrompt = trimmed;
     if (options?.inlineTarget) {

@@ -6,7 +6,7 @@ src-tauri/target/
 src-tauri/gen/
 
 # Local AI weights, caches, and runtime data
-.localgravity/
+.axon-ide/
 *.gguf
 *.gguf.part
 *.part

@@ -52,7 +52,7 @@ export const TopBar: React.FC = () => {
             <Orbit className="w-4 h-4" />
           </div>
           <span className="text-sm font-semibold tracking-tight text-ink-primary">
-            LocalGravity
+            Axon
           </span>
           <span className="text-[10px] uppercase tracking-wider px-1.5 py-0.5 rounded bg-surface-elevated text-ink-muted border border-border-subtle">
             {t.badgeLocal}

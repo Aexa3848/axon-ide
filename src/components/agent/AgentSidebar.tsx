@@ -253,7 +253,7 @@ export const AgentSidebar: React.FC<{ fullWidth?: boolean }> = ({ fullWidth = fa
                 ) : (
                   <>
                     <Bot className="w-3.5 h-3.5 text-accent-primary" />
-                    <span className="text-indigo-300">LocalGravity</span>
+                    <span className="text-indigo-300">Axon</span>
                   </>
                 )}
                 {msg.stepInfo && (

@@ -25,8 +25,8 @@ export interface IdeThemeDefinition {
 
 export const BUILTIN_THEMES: IdeThemeDefinition[] = [
   {
-    id: 'antigravity-obsidian',
-    name: 'Antigravity Obsidian',
+    id: 'axon-obsidian',
+    name: 'Axon Obsidian',
     source: 'builtin',
     base: 'vs-dark',
     cssVars: {
@@ -200,7 +200,7 @@ export function applyIdeTheme(theme: IdeThemeDefinition): void {
 }
 
 export function applyCustomCssOverride(cssText: string): void {
-  const id = 'localgravity-custom-theme-css';
+  const id = 'axon-custom-theme-css';
   let styleEl = document.getElementById(id) as HTMLStyleElement | null;
   if (!styleEl) {
     styleEl = document.createElement('style');
@@ -271,7 +271,7 @@ interface VsCodeRawTheme {
 
 /**
  * Parses a standard VS Code Color Theme JSON / JSONC file and converts both workbench colors
- * and TextMate tokenColors into a live LocalGravity + Monaco Editor theme.
+ * and TextMate tokenColors into a live Axon + Monaco Editor theme.
  */
 export function parseVsCodeThemeJson(
   rawText: string,

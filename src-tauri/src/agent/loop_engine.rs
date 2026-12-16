@@ -250,7 +250,7 @@ pub async fn run_agent_loop(
     }
 
     let system_prompt = format!(
-        "You are LocalGravity, an autonomous local AI software engineering agent.\n\
+        "You are Axon, an autonomous local AI software engineering agent.\n\
          Workspace root: {workspace}\n\
          Workflow:\n\
          1. Reason carefully inside <think>...</think> tags before acting.\n\

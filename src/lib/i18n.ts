@@ -151,7 +151,7 @@ const ru = {
   hubResume: 'Продолжить',
   hubGet: 'Скачать',
   hubPausedNote: 'На паузе (докачка HTTP Range)',
-  hubDownloadedTitle: 'Скачанные локальные веса (~/.localgravity/models)',
+  hubDownloadedTitle: 'Скачанные локальные веса (~/.axon-ide/models)',
   hubLoadInLlama: 'Загрузить в llama-server',
   hubPartial: 'Не докачан (.part)',
 
@@ -341,7 +341,7 @@ const en: typeof ru = {
   hubResume: 'Resume',
   hubGet: 'Get',
   hubPausedNote: 'Paused (HTTP Range resumable)',
-  hubDownloadedTitle: 'Downloaded Local Weights (~/.localgravity/models)',
+  hubDownloadedTitle: 'Downloaded Local Weights (~/.axon-ide/models)',
   hubLoadInLlama: 'Load in llama-server',
   hubPartial: 'Partial (.part)',
 

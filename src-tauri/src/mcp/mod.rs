@@ -138,7 +138,7 @@ fn mcp_config_path() -> PathBuf {
     let base = std::env::var("HOME").unwrap_or_else(|_| ".".to_string());
 
     PathBuf::from(base)
-        .join(".localgravity")
+        .join(".axon-ide")
         .join("mcp_servers.json")
 }
 
@@ -293,7 +293,7 @@ impl McpState {
                     "protocolVersion": "2024-11-05",
                     "capabilities": {},
                     "clientInfo": {
-                        "name": "LocalGravity IDE",
+                        "name": "Axon IDE",
                         "version": "0.1.0"
                     }
                 }),
